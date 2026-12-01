@@ -13,7 +13,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v3.7.0
     - name: Rustup upgrade
       run: rustup install nightly
     - name: Install clippy
