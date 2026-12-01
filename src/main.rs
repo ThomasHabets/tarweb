@@ -66,6 +66,11 @@ mod allocation_tripwire {
             Self {}
         }
     }
+    impl Drop for TempAllow {
+        fn drop(&mut self) {
+            // Dummy just to suppress clippy.
+        }
+    }
     pub(crate) fn disable_allocs() {}
 }
 

@@ -1283,8 +1283,7 @@ fn main() -> Result<()> {
         .unwrap_or_else(|| {
             std::thread::available_parallelism().map_or(1, std::num::NonZeroUsize::get)
         })
-        .max(1)
-        .min(MAX_WORKERS);
+        .clamp(1, MAX_WORKERS);
     info!("Using {worker_count} HTTP/3 worker threads");
 
     let server_config = Arc::new(make_server_config(&opt)?);
