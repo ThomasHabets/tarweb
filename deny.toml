@@ -4,9 +4,6 @@ no-default-features = false
 
 [advisories]
 ignore = [
-        # Unmaintained deps of stderrlog.
-        # Should be fixed when successor to 0.6.0 is released.
-        "RUSTSEC-2026-0543", # chrono
 ]
 
 [licenses]

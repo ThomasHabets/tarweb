@@ -39,7 +39,6 @@ rtsan-standalone = "0.1"
 rustls = { version = "0.23", features = ["prefer-post-quantum"] }
 sha3 = "0.10"
 subtle = "2"
-stderrlog = "0.6"
 tar = "0.4"
 tracing = "0.1.41"
 tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
@@ -52,7 +51,6 @@ prost-reflect = { version = "0.16.2", features = ["text-format"] }
 libseccomp = "0.4.0"
 caps = "0.5.6"
 landlock = "0.4.3"
-chrono = "0.4.45"
 quinn-proto = { version = "0.11.14", default-features = false, features = ["bloom", "log", "rustls-ring"] }
 rand = "0.9"
 
@@ -69,9 +67,6 @@ rcgen = "0.14.5"
 # Not supported on riscv64
 #rtsan = ["rtsan-standalone/enable"]
 alloc-tripwire = []
-
-[profile.release]
-#debug = true
 
 [lib]
 name = "tarweb"
