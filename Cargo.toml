@@ -16,7 +16,6 @@ anyhow = "1"
 # Not sure why I need to have the zeroize feature *and* dependency.
 # The feature doesn't seem to add anything.
 arrayvec = { version = "0.7", features = ["zeroize"]}
-boring = "4"
 bytes = "1"
 clap = { version = "4", features = ["derive"] }
 core_affinity = "0.8"
@@ -45,17 +44,11 @@ tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
 tokio = { version = "1.48.0", features = ["macros", "net", "rt-multi-thread", "signal", "time"] }
 zeroize = { version = "1", features = ["simd"] }
 regex = "1.12.2"
-prost = "0.14.1"
-serde = { version = "1.0.228", features = ["derive"] }
-prost-reflect = { version = "0.16.2", features = ["text-format"] }
 libseccomp = "0.4.0"
 caps = "0.5.6"
 landlock = "0.4.3"
 quinn-proto = { version = "0.11.14", default-features = false, features = ["bloom", "log", "rustls-ring"] }
 rand = "0.9"
-
-[build-dependencies]
-prost-build = "0.14.1"
 
 [dev-dependencies]
 tokio = { version = "1.48.0", features = ["macros", "net", "rt-multi-thread", "process", "sync", "time"] }
