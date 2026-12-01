@@ -530,7 +530,7 @@ impl Connection {
 
     #[must_use]
     fn closing(&self) -> bool {
-        matches![self.state, State::Closing]
+        matches!(self.state, State::Closing)
     }
 
     // Header bytes have been put in `header_buf`, so this triggers write.
@@ -1527,7 +1527,7 @@ fn handle_connection(
     modern: bool,
     ops: &mut SQueue,
 ) -> Result<()> {
-    let is_nop = matches![hook.op, UserDataOp::Nop];
+    let is_nop = matches!(hook.op, UserDataOp::Nop);
     match hook.op {
         UserDataOp::SetSockOpt => {
             debug!("Setsockopt returned {}", hook.result);
